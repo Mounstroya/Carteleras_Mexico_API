@@ -140,3 +140,5 @@ If this project saved you some time, you can buy me a coffee:
 ---
 
 ## License
+
+[MIT](LICENSE)
